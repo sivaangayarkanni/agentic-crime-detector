@@ -1,0 +1,261 @@
+{
+  "Andhra Pradesh": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Arunachal Pradesh": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Assam": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Bihar": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Chhattisgarh": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Delhi": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Goa": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Gujarat": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Haryana": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Himachal Pradesh": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Jharkhand": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Karnataka": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Kerala": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Madhya Pradesh": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Maharashtra": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Manipur": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Meghalaya": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Mizoram": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Nagaland": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Odisha": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Punjab": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Rajasthan": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Sikkim": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Tamil Nadu": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Telangana": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Tripura": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Uttar Pradesh": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Uttarakhand": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "West Bengal": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Jammu and Kashmir": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Ladakh": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Chandigarh": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Dadra and Nagar Haveli": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Daman and Diu": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Lakshadweep": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Puducherry": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  },
+  "Andaman and Nicobar Islands": {
+    "police": "100",
+    "women": "181",
+    "ambulance": "108",
+    "fire": "101",
+    "disaster": "108"
+  }
+}
